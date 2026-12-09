@@ -1,25 +1,24 @@
 # Birch Code — Releases
 
-Distribution channel for [Birch Code](https://www.birch.build) — a Git UI for parallel AI workflows on macOS, Windows, and Linux.
+Release archive for [Birch](https://www.birch.build), one desktop app for your coding agents, on macOS and Windows.
 
-This is a release-only repository: it hosts the GitHub Releases that the landing page and in-app update checks pull from. The product itself is closed-source for now.
+This is a release-only repository. Each GitHub Release here carries that version's installers, portable builds and update packages, and its notes are what the landing page shows as recent releases. Downloads from the website and in-app updates come from `updates.birch.build`, not from here. The product itself is closed-source for now.
 
 ## Download
 
-- [**Latest release →**](https://github.com/aidmsu/birch-code-releases/releases/latest)
+- [**birch.build**](https://www.birch.build/#download): detects your OS and architecture and links to the right installer
+- [Latest release →](https://github.com/aidmsu/birch-code-releases/releases/latest)
 - [All releases →](https://github.com/aidmsu/birch-code-releases/releases)
-- [**birch.build**](https://www.birch.build) — auto-detects your OS and architecture, links directly to the right binary
 
 ## Platforms
 
-Each release ships binaries for every supported platform:
+| Platform                          | Installer                   | Portable build                 |
+| --------------------------------- | --------------------------- | ------------------------------ |
+| Windows 10 or 11, x64             | `Birch-win-Setup.exe`       | `Birch-win-Portable.zip`       |
+| macOS 11 or later, Apple Silicon  | `Birch-osx-arm64-Setup.pkg` | `Birch-osx-arm64-Portable.zip` |
+| macOS 11 or later, Intel          | `Birch-osx-x64-Setup.pkg`   | `Birch-osx-x64-Portable.zip`   |
 
-| Platform              | File pattern                                |
-| --------------------- | ------------------------------------------- |
-| Windows x64           | `*-win-x64.zip`                             |
-| macOS Intel           | `*-osx-x64.dmg`                             |
-| macOS Apple Silicon   | `*-osx-arm64.dmg`                           |
-| Linux x64             | `*-linux-x64.tar.gz` / `.AppImage` / `.deb` |
+There is no Linux build yet. The macOS builds are signed and notarized, and the Windows build is signed. The `*.nupkg`, `RELEASES*` and `*.json` files in a release are update packages and feed data for the app's updater, not for manual download.
 
 ## Documentation
 
