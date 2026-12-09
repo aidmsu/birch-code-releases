@@ -1,6 +1,6 @@
 # Birch Code — Releases
 
-Distribution channel for [Birch Code](https://getbirch.dev) — a Git UI for parallel AI workflows on macOS, Windows, and Linux.
+Distribution channel for [Birch Code](https://www.birch.build) — a Git UI for parallel AI workflows on macOS, Windows, and Linux.
 
 This is a release-only repository: it hosts the GitHub Releases that the landing page and in-app update checks pull from. The product itself is closed-source for now.
 
@@ -8,7 +8,7 @@ This is a release-only repository: it hosts the GitHub Releases that the landing
 
 - [**Latest release →**](https://github.com/aidmsu/birch-code-releases/releases/latest)
 - [All releases →](https://github.com/aidmsu/birch-code-releases/releases)
-- [**getbirch.dev**](https://getbirch.dev) — auto-detects your OS and architecture, links directly to the right binary
+- [**birch.build**](https://www.birch.build) — auto-detects your OS and architecture, links directly to the right binary
 
 ## Platforms
 
@@ -23,7 +23,7 @@ Each release ships binaries for every supported platform:
 
 ## Documentation
 
-Full docs: [docs.getbirch.dev](https://docs.getbirch.dev/)
+Full docs: [docs.birch.build](https://docs.birch.build/)
 
 ## Issues & Feedback
 
