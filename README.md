@@ -15,8 +15,8 @@ This is a release-only repository. Each GitHub Release here carries that version
 | Platform                          | Installer                   | Portable build                 |
 | --------------------------------- | --------------------------- | ------------------------------ |
 | Windows 10 or 11, x64             | `Birch-win-Setup.exe`       | `Birch-win-Portable.zip`       |
-| macOS 11 or later, Apple Silicon  | `Birch-osx-arm64-Setup.pkg` | `Birch-osx-arm64-Portable.zip` |
-| macOS 11 or later, Intel          | `Birch-osx-x64-Setup.pkg`   | `Birch-osx-x64-Portable.zip`   |
+| macOS 15 or later, Apple Silicon  | `Birch-osx-arm64-Setup.pkg` | `Birch-osx-arm64-Portable.zip` |
+| macOS 15 or later, Intel          | `Birch-osx-x64-Setup.pkg`   | `Birch-osx-x64-Portable.zip`   |
 
 There is no Linux build yet. The macOS builds are signed and notarized, and the Windows build is signed. The `*.nupkg`, `RELEASES*` and `*.json` files in a release are update packages and feed data for the app's updater, not for manual download.
 
